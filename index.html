@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>To Do App</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<div class="container">
+
+  <!-- User -->
+  <div class="profile">
+    <input id="username-input" placeholder="Masukkan nama..." />
+    <h2 id="username-display"></h2>
+    <p>To Do Manager</p>
+  </div>
+
+  <!-- Time -->
+  <div class="time" id="time"></div>
+
+  <!-- Input -->
+  <form id="todo-form">
+    <textarea id="task-input" placeholder="Tulis tugas..."></textarea>
+
+    <select id="priority">
+      <option value="low">Low</option>
+      <option value="medium">Medium</option>
+      <option value="high">High</option>
+    </select>
+
+    <button type="submit">Tambah</button>
+  </form>
+
+  <!-- Filter -->
+  <button id="filter-today">Tampilkan Hari Ini</button>
+  <button id="show-all">Tampilkan Semua</button>
+
+  <!-- Actions -->
+  <button id="delete-all" class="danger">Delete All</button>
+
+  <!-- Lists -->
+  <h3>To Do</h3>
+  <ul id="todo-list"></ul>
+
+  <h3>Done</h3>
+  <ul id="done-list"></ul>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
